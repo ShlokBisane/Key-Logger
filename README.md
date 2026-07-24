@@ -91,7 +91,3 @@ python Keylogger.py
 4. **Exit Mechanism**: `on_release` checks for `keyboard.Key.esc` to break the listener thread cleanly.
 
 ---
-
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
