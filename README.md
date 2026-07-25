@@ -56,7 +56,7 @@ Ensure you have Python installed (Python 3.x recommended).
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/ShlokBisane/Key-Logger
    cd "major project"
    ```
 
